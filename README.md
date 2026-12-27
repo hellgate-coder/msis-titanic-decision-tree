@@ -12,7 +12,7 @@ Which passenger characteristics best explain who survived the Titanic, and how w
 
 ## Dataset
 
-`Titanic.csv`: 891 passengers with 12 columns, including `Survived`, `Pclass`, `Sex`, `Age`, `SibSp`, `Parch`, `Fare`, `Cabin`, and `Embarked`. The model uses only `Sex` (coded as `SexCode`: male = 0, female = 1) and `Pclass`.
+`titanic-dataset.csv`: 891 passengers with 12 columns, including `Survived`, `Pclass`, `Sex`, `Age`, `SibSp`, `Parch`, `Fare`, `Cabin`, and `Embarked`. The model uses only `Sex` (coded as `SexCode`: male = 0, female = 1) and `Pclass`.
 
 ## Method
 
@@ -51,16 +51,16 @@ Which passenger characteristics best explain who survived the Titanic, and how w
 
 ## Files
 
-- `Project 5_BIS 581 (1).ipynb`: the notebook with code and outputs
-- `Project 5_BIS 581 (1).html`: the notebook exported to HTML
-- `Project 5_BIS 581 (1).pdf`: the notebook exported to PDF
-- `Titanic.csv`: the dataset
+- `titanic-decision-tree.ipynb`: the notebook with code and outputs
+- `titanic-decision-tree.html`: the notebook exported to HTML
+- `titanic-decision-tree.pdf`: the notebook exported to PDF
+- `titanic-dataset.csv`: the dataset
 
 ## Running it
 
 ```bash
 pip install pandas numpy scikit-learn matplotlib jupyter
-jupyter notebook "Project 5_BIS 581 (1).ipynb"
+jupyter notebook "titanic-decision-tree.ipynb"
 ```
 
-The notebook reads `Titanic.csv` from the same folder.
+The notebook reads `titanic-dataset.csv` from the same folder.
